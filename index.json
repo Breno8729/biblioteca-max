@@ -1,0 +1,115 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-12-23",
+  "descricao": "Biblioteca própria de modelos de sites do Max (agente gerador de sites com IA). Cada modelo tem código base (HTML/CSS/JS + three.js), prompt em português e imagem de capa.",
+  "modelos": [
+    {
+      "id": "clinica-odontologica",
+      "nome": "Clínica Sorriso Vivo",
+      "nicho": "Clínica odontológica",
+      "tags": [
+        "odontologia", "dentista", "clínica", "saúde", "sorriso", "implante", "ortodontia",
+        "clareamento", "estética dental", "consultório"
+      ],
+      "descricao": "Landing page para clínica odontológica com esfera de partículas 3D em verde-menta, visual leve e foco em agendamento de avaliação.",
+      "cor_destaque": "#0d9488",
+      "cor_fundo": "#f4faf8",
+      "pasta": "modelos/clinica-odontologica",
+      "prompt": "modelos/clinica-odontologica/prompt.md",
+      "capa": "modelos/clinica-odontologica/capa.jpg",
+      "arquivo_entrada": "index.html",
+      "elemento_3d": "Esfera de partículas (fibonacci) com anéis orbitais e cristais flutuantes",
+      "palavras_chave": [
+        "odontologia", "odontológica", "odontologico", "dentista", "dental", "dente", "sorriso",
+        "clínica", "clinica", "consultório", "implante", "ortodontia", "clareamento", "aparelho"
+      ]
+    },
+    {
+      "id": "cafeteria",
+      "nome": "Café Aurora",
+      "nicho": "Cafeteria",
+      "tags": [
+        "cafeteria", "café", "coffee shop", "padaria", "confeitaria", "bistrô", "doceria",
+        "torra", "espresso", "brunch", "restaurante"
+      ],
+      "descricao": "Landing page para cafeteria de torra própria com xícara 3D flutuante, vapor em partículas e grãos orbitando em tom âmbar sobre fundo escuro.",
+      "cor_destaque": "#e8a33d",
+      "cor_fundo": "#140e0a",
+      "pasta": "modelos/cafeteria",
+      "prompt": "modelos/cafeteria/prompt.md",
+      "capa": "modelos/cafeteria/capa.jpg",
+      "arquivo_entrada": "index.html",
+      "elemento_3d": "Xícara flutuante com café, vapor em partículas e grãos de café orbitando",
+      "palavras_chave": [
+        "cafeteria", "café", "cafe", "cafés", "coffee", "espresso", "cappuccino", "padaria",
+        "confeitaria", "doceria", "bistrô", "bistro", "torra", "grãos", "brunch", "barista"
+      ]
+    },
+    {
+      "id": "portfolio-dev",
+      "nome": "Portfólio Lucas Andrade",
+      "nicho": "Portfólio de designer e desenvolvedor",
+      "tags": [
+        "portfólio", "designer", "desenvolvedor", "dev", "front-end", "freelancer",
+        "programador", "criativo", "pessoal", "ux", "ui"
+      ],
+      "descricao": "Portfólio pessoal para designer ou desenvolvedor com cards de interface orbitando um núcleo wireframe, em violeta e ciano sobre fundo escuro.",
+      "cor_destaque": "#a78bfa",
+      "cor_fundo": "#07070f",
+      "pasta": "modelos/portfolio-dev",
+      "prompt": "modelos/portfolio-dev/prompt.md",
+      "capa": "modelos/portfolio-dev/capa.jpg",
+      "arquivo_entrada": "index.html",
+      "elemento_3d": "Cards de interface orbitando um núcleo icosaedro wireframe com estrelas de fundo",
+      "palavras_chave": [
+        "portfólio", "portfolio", "portifolio", "designer", "desenvolvedor", "desenvolvedora",
+        "dev", "programador", "programadora", "front-end", "frontend", "freelancer", "criativo",
+        "pessoal", "curriculo", "currículo", "ux", "ui", "web designer"
+      ]
+    },
+    {
+      "id": "curso-online",
+      "nome": "Fluxo IA — Curso Online",
+      "nicho": "Curso online",
+      "tags": [
+        "curso", "online", "ead", "infoproduto", "treinamento", "aula", "mentoria",
+        "formação", "educação", "automação", "inteligência artificial"
+      ],
+      "descricao": "Landing page de venda para curso online com ondas de conhecimento em wireframe 3D em camadas, azul e índigo, com módulos, planos e FAQ.",
+      "cor_destaque": "#38bdf8",
+      "cor_fundo": "#060b18",
+      "pasta": "modelos/curso-online",
+      "prompt": "modelos/curso-online/prompt.md",
+      "capa": "modelos/curso-online/capa.jpg",
+      "arquivo_entrada": "index.html",
+      "elemento_3d": "Três ondas em wireframe (malhas senoidais) em camadas com partículas subindo",
+      "palavras_chave": [
+        "curso", "cursos", "curso online", "curso livre", "ead", "infoproduto", "treinamento", "aula", "aulas", "videoaula",
+        "mentoria", "formação", "formacao", "educação", "educacao", "ensino", "escola", "capacitação",
+        "treinamento", "automação", "inteligência artificial", "ia"
+      ]
+    },
+    {
+      "id": "loja-roupas",
+      "nome": "Vestê — Loja de Roupas",
+      "nicho": "Loja de roupas",
+      "tags": [
+        "loja", "roupas", "moda", "vestuário", "boutique", "e-commerce", "coleção",
+        "look", "vestido", "camisa", "alfaiataria"
+      ],
+      "descricao": "Landing page para loja de roupas com tecido ondulante metálico em 3D, tom framboesa sobre fundo creme, vitrine de produtos e captura de e-mail.",
+      "cor_destaque": "#e11d48",
+      "cor_fundo": "#fbf7f2",
+      "pasta": "modelos/loja-roupas",
+      "prompt": "modelos/loja-roupas/prompt.md",
+      "capa": "modelos/loja-roupas/capa.jpg",
+      "arquivo_entrada": "index.html",
+      "elemento_3d": "Tecido ondulante metálico (malha deformada em tempo real) com brilhos flutuantes",
+      "palavras_chave": [
+        "roupa", "roupas", "loja", "moda", "vestuário", "vestuario", "boutique", "vestido",
+        "camisa", "calça", "calca", "blazer", "coleção", "colecao", "look", "lookbook",
+        "alfaiataria", "e-commerce", "ecommerce", "varejo", "feminina", "masculina"
+      ]
+    }
+  ]
+}

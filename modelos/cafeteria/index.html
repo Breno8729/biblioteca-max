@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Aurora | Cafeteria de torra própria</title>
+  <meta name="description" content="Cafeteria de bairro com torra própria, grãos de origem e confeitaria feita na casa. Venha tomar um café com calma." />
+  <link rel="stylesheet" href="./estilo.css" />
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a href="#inicio" class="marca" aria-label="Café Aurora">
+        <svg class="marca__icone" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M5 12h17v7a8.5 8.5 0 0 1-17 0v-7Z" />
+          <path d="M22 14h2.5a4 4 0 0 1 0 8H22" fill="none" stroke="currentColor" stroke-width="2.2" />
+          <path d="M11 3c-1.6 2 1.6 3.2 0 5.5M16 3c-1.6 2 1.6 3.2 0 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <span>Café <em>Aurora</em></span>
+      </a>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#torra">Nossa torra</a>
+        <a href="#visite">Onde estamos</a>
+        <a href="#visite" class="botao botao--pequeno">Reservar mesa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero__grade">
+        <div class="hero__texto">
+          <p class="selo"><span></span>Torra própria · desde 2018</p>
+          <h1>Um café que acolhe. Um lugar para <em>ficar</em>.</h1>
+          <p class="hero__resumo">
+            Grãos selecionados de pequenos produtores, torrados aqui mesmo, todas as terças.
+            Espresso encorpado, coados pacientemente e confeitaria saindo do forno pela manhã.
+          </p>
+          <div class="hero__acoes">
+            <a href="#cardapio" class="botao">Ver o cardápio</a>
+            <a href="#visite" class="botao botao--fantasma">Como chegar</a>
+          </div>
+          <div class="hero__avaliacao">
+            <div class="estrelas" aria-label="4,9 de 5 estrelas">★★★★★</div>
+            <p><strong>4,9</strong> no Google · <span>+2.100 avaliações de quem senta, toma um café e volta</span></p>
+          </div>
+        </div>
+        <div class="hero__palco">
+          <div class="cena-3d" id="cena" data-cor="#e8a33d" aria-hidden="true">
+            <canvas id="canvas"></canvas>
+            <div class="cena-3d__fallback"></div>
+          </div>
+          <div class="aniversario">
+            <span class="aniversario__linha"></span>
+            <span>ABERTO HOJE · 7h às 20h</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faixa" aria-label="Diferenciais">
+      <div class="container faixa__interno">
+        <span>Grãos de origem única</span>
+        <span>Torra artesanal semanal</span>
+        <span>Confeitaria própria</span>
+        <span>Wi-Fi e tomadas em todas as mesas</span>
+      </div>
+    </section>
+
+    <section class="secao" id="cardapio">
+      <div class="container">
+        <div class="secao__topo">
+          <p class="rotulo">Cardápio</p>
+          <h2>Os favoritos da casa</h2>
+          <p>Uma seleção curta e caprichada. O restante está no balcão, esperando por você.</p>
+        </div>
+        <div class="cardapio">
+          <article class="item-cardapio">
+            <div class="item-cardapio__topo"><h3>Espresso Aurora</h3><span>R$ 9</span></div>
+            <p>Blend da casa com notas de cacau e caramelo. Curto, doce e encorpado.</p>
+            <span class="etiqueta">Mais pedido</span>
+          </article>
+          <article class="item-cardapio">
+            <div class="item-cardapio__topo"><h3>Coado V60</h3><span>R$ 16</span></div>
+            <p>Grão filtrante da semana, preparado na sua frente em 4 minutos.</p>
+            <span class="etiqueta">Origem única</span>
+          </article>
+          <article class="item-cardapio">
+            <div class="item-cardapio__topo"><h3>Latte de Baunilha</h3><span>R$ 18</span></div>
+            <p>Leite vaporizado cremoso, xarope de baunilha de Madagascar e arte no copo.</p>
+          </article>
+          <article class="item-cardapio">
+            <div class="item-cardapio__topo"><h3>Cold Brew</h3><span>R$ 17</span></div>
+            <p>Extração a frio por 16 horas. Leve, adocicado e refrescante.</p>
+            <span class="etiqueta">Sem açúcar</span>
+          </article>
+          <article class="item-cardapio">
+            <div class="item-cardapio__topo"><h3>Pão de queijo da casa</h3><span>R$ 12</span></div>
+            <p>Assado de hora em hora, com queijo canastra e crosta dourada.</p>
+          </article>
+          <article class="item-cardapio">
+            <div class="item-cardapio__topo"><h3>Bolo de cenoura</h3><span>R$ 14</span></div>
+            <p>Fatia generosa, massa úmida e cobertura de chocolate meio amargo.</p>
+            <span class="etiqueta">Feito no dia</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--torra" id="torra">
+      <div class="container torra">
+        <div class="torra__texto">
+          <p class="rotulo">Nossa torra</p>
+          <h2>Do pé de café até a sua xícara, com gente de verdade no meio</h2>
+          <p>
+            Todo grão que entra aqui passa pela nossa torra, feita em lotes pequenos.
+            Assim garantimos o ponto certo de doçura e um café sempre fresco, nunca guardado por meses.
+          </p>
+          <ul class="lista">
+            <li><strong>Produtores parceiros</strong><span>Compramos direto de fazendas de Minas e do Espírito Santo.</span></li>
+            <li><strong>Torra em lotes de 4 kg</strong><span>Perfis ajustados a cada safra, com registro de data em cada pacote.</span></li>
+            <li><strong>Você leva para casa</strong><span>Grãos moídos na hora, pacotes de 250 g e assinatura mensal de café.</span></li>
+          </ul>
+        </div>
+        <div class="torra__numeros">
+          <div><strong>7</strong><span>anos torrando no bairro</span></div>
+          <div><strong>12</strong><span>produtores parceiros</span></div>
+          <div><strong>48h</strong><span>do grão à sua xícara</span></div>
+          <div><strong>100%</strong><span>café brasileiro</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="depoimento">
+      <div class="container">
+        <blockquote>
+          <p>“Entrei por acaso numa terça de manhã e virou meu escritório. O coado muda toda semana e o pão de queijo é sério. A equipe lembra do seu nome.”</p>
+          <footer>— Renata P., cliente desde 2021</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="secao secao--visite" id="visite">
+      <div class="container visite">
+        <div class="visite__cartao">
+          <p class="rotulo">Venha tomar um café</p>
+          <h2>Estamos na esquina da Rua do Sol com a Praça da Estação</h2>
+          <p class="visite__endereco">Rua do Sol, 148 — Centro · Estacionamento conveniado ao lado</p>
+          <dl class="horarios">
+            <div><dt>Segunda a sexta</dt><dd>7h às 20h</dd></div>
+            <div><dt>Sábado</dt><dd>8h às 18h</dd></div>
+            <div><dt>Domingo</dt><dd>8h às 14h</dd></div>
+          </dl>
+          <div class="visite__acoes">
+            <a href="https://wa.me/5500000000000" class="botao">Reservar mesa pelo WhatsApp</a>
+            <a href="#inicio" class="botao botao--fantasma">Voltar ao topo</a>
+          </div>
+        </div>
+        <div class="visite__mesa" aria-hidden="true">
+          <div class="mesa__xícara"></div>
+          <div class="mesa__vapor v1"></div>
+          <div class="mesa__vapor v2"></div>
+          <span class="mesa__texto">café<br />feito<br />devagar</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__interno">
+      <span><strong>Café Aurora</strong> · torra própria e cafeteria</span>
+      <span>@cafeaurora · (00) 0000-0000 · Site demonstrativo</span>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

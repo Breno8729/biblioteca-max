@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca de modelos 3D do Max</title>
+  <meta name="description" content="Biblioteca própria de modelos de sites 3D do Max: veja o preview de cada modelo aqui mesmo, leia o prompt e copie com um clique." />
+  <link rel="stylesheet" href="biblioteca.css" />
+</head>
+<body>
+  <!-- Tela de login: nada da biblioteca aparece antes de acertar a senha -->
+  <section class="login" id="login" aria-labelledby="login-titulo">
+    <div class="login__caixa" id="login-caixa">
+      <span class="marca__simbolo login__simbolo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#1c0a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="5" y="10.5" width="14" height="9.8" rx="3" />
+          <path d="M8.2 10.5V7.8a3.8 3.8 0 0 1 7.6 0v2.7" />
+          <circle cx="12" cy="15.4" r="1.3" fill="#1c0a2e" stroke="none" />
+        </svg>
+      </span>
+      <p class="rotulo">Biblioteca privada</p>
+      <h1 id="login-titulo">Entre para abrir a biblioteca</h1>
+      <p class="login__frase">Digite a senha para ver os modelos de sites 3D do Max.</p>
+      <form class="login__form" id="login-form" novalidate>
+        <label class="login__rotulo" for="senha">Senha</label>
+        <div class="login__campo">
+          <input
+            type="password"
+            id="senha"
+            name="senha"
+            autocomplete="current-password"
+            autocapitalize="off"
+            autocorrect="off"
+            spellcheck="false"
+            placeholder="Digite a senha"
+            required
+          />
+          <button type="button" class="login__olho" id="mostrar-senha" aria-label="Mostrar senha" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </button>
+        </div>
+        <p class="login__erro" id="login-erro" role="alert" hidden></p>
+        <button type="submit" class="botao botao--principal login__entrar" id="botao-entrar">Entrar</button>
+      </form>
+      <p class="login__nota">Acesso exclusivo do Breno. O navegador lembra do acesso depois que você entra; a senha não fica guardada.</p>
+    </div>
+  </section>
+
+  <!-- A biblioteca só aparece depois do login -->
+  <div id="app" hidden>
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a class="marca" id="marca" href="#biblioteca" aria-label="Biblioteca de modelos 3D do Max — ir para o início">
+        <span class="marca__simbolo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1c0a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.6 20.4 7.4v9.2L12 21.4 3.6 16.6V7.4L12 2.6Z" />
+            <path d="M3.8 7.5 12 12.2l8.2-4.7M12 12.2v9" />
+          </svg>
+        </span>
+        <span class="marca__texto">
+          <strong>Biblioteca</strong>
+          <span>Modelos 3D do Max</span>
+        </span>
+      </a>
+      <div class="cabecalho__direita">
+        <p class="cabecalho__selo"><i aria-hidden="true"></i>three.js via CDN</p>
+        <button type="button" class="botao botao--vidro botao--sair" id="botao-sair" aria-label="Sair e bloquear a biblioteca">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15 8l4 4-4 4M19 12H9" />
+          </svg>
+          <span>Sair</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Vitrine da biblioteca -->
+    <section id="biblioteca" aria-labelledby="titulo-biblioteca">
+      <div class="container hero">
+        <p class="hero__selo"><i aria-hidden="true"></i>Biblioteca de modelos do Max</p>
+        <h1 id="titulo-biblioteca">Sites que já nascem <em>em 3D</em>.</h1>
+        <p class="hero__frase">
+          Cinco modelos prontos de sites animados em 3D, com código, prompt e preview.
+          Escolha um, veja o site rodando aqui mesmo e copie o prompt para o cliente.
+        </p>
+        <ul class="hero__pontos">
+          <li>5 modelos prontos</li>
+          <li>Preview dentro da página</li>
+          <li>Prompt copiável</li>
+          <li>Acesso com senha</li>
+        </ul>
+      </div>
+
+      <div class="container">
+        <div class="controles">
+          <div class="busca">
+            <svg class="busca__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.2-3.2" />
+            </svg>
+            <input
+              type="search"
+              id="busca"
+              placeholder="Buscar por nicho, tag ou palavra"
+              aria-label="Buscar modelos por nicho, tag ou palavra-chave"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button type="button" class="busca__limpar" id="limpar-busca" aria-label="Limpar busca" hidden>×</button>
+          </div>
+
+          <div class="controles__linha">
+            <div class="filtros" id="filtros" role="group" aria-label="Filtrar por nicho"></div>
+            <p class="contagem" id="contagem" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="vitrine" id="vitrine"></div>
+
+        <div class="vazio" id="vazio" hidden>
+          <span class="vazio__icone" aria-hidden="true">⌕</span>
+          <h2>Nenhum modelo por aqui</h2>
+          <p id="vazio-texto">Não achamos nenhum modelo com esses filtros. Tente outra palavra ou limpe a busca.</p>
+          <button type="button" class="botao botao--vidro" id="limpar-filtros">Limpar busca e filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modelo aberto dentro da própria página -->
+    <section class="detalhe" id="detalhe" aria-label="Preview do modelo" hidden>
+      <div class="detalhe__barra">
+        <button type="button" class="botao botao--vidro" id="botao-voltar" aria-label="Voltar à biblioteca">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5M11 6l-6 6 6 6" />
+          </svg>
+          Voltar
+        </button>
+
+        <div class="detalhe__info">
+          <span class="detalhe__ponto" aria-hidden="true"></span>
+          <div>
+            <strong id="detalhe-nome"></strong>
+            <span id="detalhe-nicho"></span>
+          </div>
+        </div>
+
+        <div class="detalhe__acoes">
+          <button type="button" class="botao botao--vidro" id="botao-prompt" aria-expanded="false" aria-controls="prompt">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" />
+              <path d="M14 3v5h5M9 13h6M9 17h4" />
+            </svg>
+            Ver prompt
+          </button>
+          <button type="button" class="botao botao--vidro" id="botao-tela-cheia" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5" />
+            </svg>
+            <span id="rotulo-tela-cheia">Tela cheia</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="detalhe__palco" id="palco-modelo">
+        <div class="detalhe__carregando" id="detalhe-carregando">
+          <span class="detalhe__spinner" aria-hidden="true"></span>
+          <span>Carregando o preview do modelo…</span>
+        </div>
+        <iframe id="preview" title="Preview do modelo" allow="fullscreen"></iframe>
+      </div>
+      <p class="detalhe__nota">
+        O preview é o site do modelo rodando de verdade. Role e clique dentro dele como numa aba.
+        Para parar a animação 3D, use “Voltar”.
+      </p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__interno">
+      <p><strong>Biblioteca de modelos 3D do Max</strong> · HTML, CSS, JavaScript e three.js (CDN unpkg).</p>
+      <p>Sem conta e sem servidor próprio. O three.js r160 vem do unpkg.</p>
+    </div>
+  </footer>
+  </div>
+
+  <!-- Painel do prompt (abre por cima do preview) -->
+  <div class="prompt-fundo" id="prompt-fundo" hidden></div>
+  <aside class="prompt" id="prompt" aria-label="Prompt do modelo" hidden>
+    <div class="prompt__topo">
+      <div>
+        <p class="rotulo">Prompt do modelo</p>
+        <h2 id="prompt-titulo"></h2>
+      </div>
+      <button type="button" class="icone-botao" id="fechar-prompt" aria-label="Fechar prompt">×</button>
+    </div>
+    <div class="prompt__acoes">
+      <button type="button" class="botao botao--principal botao--largo" id="copiar-prompt">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="9" y="9" width="11" height="11" rx="2.5" />
+          <path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5" />
+        </svg>
+        <span id="rotulo-copiar">Copiar prompt</span>
+      </button>
+      <span class="prompt__status" id="prompt-status" role="status" aria-live="polite"></span>
+    </div>
+    <p class="prompt__dica">
+      Cole este prompt na IA de código junto com o pedido do cliente. Troque os campos entre colchetes pelos dados reais.
+    </p>
+    <pre class="prompt__texto" id="prompt-texto" tabindex="0"></pre>
+  </aside>
+
+  <script src="senha.js"></script>
+  <script src="dados.js"></script>
+  <script src="biblioteca.js"></script>
+</body>
+</html>

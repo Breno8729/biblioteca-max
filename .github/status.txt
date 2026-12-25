@@ -1,33 +1,33 @@
 node v20.20.2
 Pillow 12.1.1
 abrindo clinica-odontologica...
-127.0.0.1 - - [25/Dec/2026 13:42:15] "GET /modelos/clinica-odontologica/ HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:42:15] "GET /modelos/clinica-odontologica/app.js HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:42:15] "GET /modelos/clinica-odontologica/estilo.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:04] "GET /modelos/clinica-odontologica/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:04] "GET /modelos/clinica-odontologica/estilo.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:04] "GET /modelos/clinica-odontologica/app.js HTTP/1.1" 200 -
 convertido modelos/clinica-odontologica/capa.jpg 640 410
-capa clinica-odontologica: 27508 bytes
+capa clinica-odontologica: 27573 bytes
 abrindo cafeteria...
-127.0.0.1 - - [25/Dec/2026 13:42:23] "GET /modelos/cafeteria/ HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:42:23] "GET /modelos/cafeteria/app.js HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:42:23] "GET /modelos/cafeteria/estilo.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:11] "GET /modelos/cafeteria/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:11] "GET /modelos/cafeteria/estilo.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:11] "GET /modelos/cafeteria/app.js HTTP/1.1" 200 -
 convertido modelos/cafeteria/capa.jpg 640 410
-capa cafeteria: 23297 bytes
+capa cafeteria: 23341 bytes
 abrindo portfolio-dev...
-127.0.0.1 - - [25/Dec/2026 13:42:29] "GET /modelos/portfolio-dev/ HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:42:29] "GET /modelos/portfolio-dev/estilo.css HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:42:29] "GET /modelos/portfolio-dev/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:17] "GET /modelos/portfolio-dev/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:17] "GET /modelos/portfolio-dev/estilo.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:17] "GET /modelos/portfolio-dev/app.js HTTP/1.1" 200 -
 convertido modelos/portfolio-dev/capa.jpg 640 410
-capa portfolio-dev: 28060 bytes
+capa portfolio-dev: 28008 bytes
 abrindo curso-online...
-127.0.0.1 - - [25/Dec/2026 13:42:34] "GET /modelos/curso-online/ HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:42:34] "GET /modelos/curso-online/estilo.css HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:42:34] "GET /modelos/curso-online/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:22] "GET /modelos/curso-online/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:22] "GET /modelos/curso-online/estilo.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:22] "GET /modelos/curso-online/app.js HTTP/1.1" 200 -
 convertido modelos/curso-online/capa.jpg 640 410
-capa curso-online: 36129 bytes
+capa curso-online: 36057 bytes
 abrindo loja-roupas...
-127.0.0.1 - - [25/Dec/2026 13:42:40] "GET /modelos/loja-roupas/ HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:42:40] "GET /modelos/loja-roupas/estilo.css HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:42:40] "GET /modelos/loja-roupas/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:28] "GET /modelos/loja-roupas/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:28] "GET /modelos/loja-roupas/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:46:28] "GET /modelos/loja-roupas/estilo.css HTTP/1.1" 200 -
 convertido modelos/loja-roupas/capa.jpg 640 410
-capa loja-roupas: 27074 bytes
-/home/runner/work/biblioteca-max/biblioteca-max/dados.js gerado com 5 modelos e seus prompts (41309 bytes).
+capa loja-roupas: 27118 bytes
+/home/runner/work/biblioteca-max/biblioteca-max/dados.js gerado com 5 modelos e seus prompts (41330 bytes).

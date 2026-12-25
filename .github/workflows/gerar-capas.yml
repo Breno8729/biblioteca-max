@@ -1,0 +1,48 @@
+name: Gerar dados e capas
+
+on:
+  push:
+    paths:
+      - .github/workflows/gerar-capas.yml
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Instalar Playwright e Chromium
+        run: |
+          mkdir -p /tmp/pw
+          cd /tmp/pw
+          npm init -y > /dev/null
+          npm install --no-audit --no-fund playwright@1.49.1
+          npx playwright install chromium --with-deps
+
+      - name: Gerar capas e dados.js
+        run: |
+          python3 -m http.server 8123 --bind 127.0.0.1 &
+          sleep 1
+          node .github/scripts/capas.mjs
+          python3 atualizar_dados.py
+
+      - name: Comitar resultados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados.js modelos/*/capa.jpg
+          if git diff --cached --quiet; then
+            echo "Nada a comitar"
+          else
+            git commit -m "Gera dados.js e capas JPG dos modelos"
+            git push
+          fi

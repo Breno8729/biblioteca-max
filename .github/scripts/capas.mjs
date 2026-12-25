@@ -4,7 +4,7 @@ import { createRequire } from "node:module";
 import { execFileSync } from "node:child_process";
 import { statSync } from "node:fs";
 
-const require = createRequire("/tmp/pw/");
+const require = createRequire("/tmp/pw/index.js");
 const { chromium } = require("playwright");
 
 const MODELOS = [
@@ -27,6 +27,7 @@ const navegador = await chromium.launch({
 
 try {
   for (const id of MODELOS) {
+    console.log(`abrindo ${id}...`);
     const pagina = await navegador.newPage({
       viewport: { width: 1280, height: 820 },
       deviceScaleFactor: 1,

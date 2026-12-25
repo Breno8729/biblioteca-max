@@ -16,6 +16,19 @@ const MODELOS = [
 ];
 const BASE = "http://127.0.0.1:8123/modelos";
 
+const CONVERTER = `
+import sys
+from PIL import Image
+origem, destino = sys.argv[1], sys.argv[2]
+img = Image.open(origem).convert("RGB")
+largura = 640
+altura = round(img.height * largura / img.width)
+img.resize((largura, altura), Image.LANCZOS).save(
+    destino, "JPEG", quality=70, optimize=True, progressive=True
+)
+print("convertido", destino, largura, altura)
+`;
+
 const navegador = await chromium.launch({
   args: [
     "--use-angle=swiftshader",
@@ -37,21 +50,9 @@ try {
     const png = `/tmp/capa-${id}.png`;
     await pagina.screenshot({ path: png });
     await pagina.close();
-    execFileSync(
-      "convert",
-      [
-        png,
-        "-resize",
-        "640x",
-        "-quality",
-        "70",
-        "-sampling-factor",
-        "4:2:0",
-        "-strip",
-        `modelos/${id}/capa.jpg`,
-      ],
-      { stdio: "inherit" }
-    );
+    execFileSync("python3", ["-c", CONVERTER, png, `modelos/${id}/capa.jpg`], {
+      stdio: "inherit",
+    });
     console.log(`capa ${id}: ${statSync(`modelos/${id}/capa.jpg`).size} bytes`);
   }
 } finally {

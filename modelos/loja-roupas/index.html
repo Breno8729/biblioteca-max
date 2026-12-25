@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vestê | Moda autoral em pequenos lotes</title>
+  <meta name="description" content="Loja de roupas autorais feitas em pequenos lotes com tecidos naturais. Vestidos, camisas, calças e alfaiataria em edições limitadas." />
+  <link rel="stylesheet" href="./estilo.css" />
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a href="#inicio" class="marca" aria-label="Vestê">VESTÊ<span>.</span></a>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Navegação principal">
+        <a href="#colecao">Coleção</a>
+        <a href="#historia">Sobre</a>
+        <a href="#depoimentos">Clientes</a>
+        <a href="#contato" class="botao botao--pequeno">Sacola <span class="sacola-contador">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero__grade">
+        <div class="hero__texto">
+          <p class="selo">Nova coleção · Verão 2027</p>
+          <h1>Roupas que dizem <em>quem você é</em>.</h1>
+          <p class="hero__resumo">
+            Peças autorais desenhadas no Brasil, costuradas em pequenos lotes com algodão, linho
+            e caimento pensado para o corpo de verdade. Menos tendência, mais identidade.
+          </p>
+          <div class="hero__acoes">
+            <a href="#colecao" class="botao">Ver a coleção</a>
+            <a href="#historia" class="botao botao--fantasma">Como produzimos</a>
+          </div>
+          <ul class="hero__selos">
+            <li><strong>Pequenos lotes</strong><span>sem desperdício</span></li>
+            <li><strong>Tecidos naturais</strong><span>algodão e linho</span></li>
+            <li><strong>Frete grátis</strong><span>acima de R$ 249</span></li>
+          </ul>
+        </div>
+        <div class="hero__palco">
+          <div class="cena-3d" id="cena" data-cor="#e11d48" aria-hidden="true">
+            <canvas id="canvas"></canvas>
+            <div class="cena-3d__fallback"></div>
+          </div>
+          <div class="hero__etiqueta">
+            <span class="hero__etiqueta-risco"></span>
+            <div>
+              <strong>Coleção Ondas</strong>
+              <span>tecidos que se movem com você</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faixa">
+      <div class="container faixa__interno">
+        <span>Frete grátis acima de R$ 249</span>
+        <span>Troca fácil em 30 dias</span>
+        <span>Costura própria em São Paulo</span>
+        <span>Parcele em até 6x sem juros</span>
+      </div>
+    </section>
+
+    <section class="secao" id="colecao">
+      <div class="container">
+        <div class="secao__topo">
+          <p class="rotulo">Coleção cápsula</p>
+          <h2>Quatro peças que resolvem o seu verão</h2>
+          <p>Edições limitadas, produzidas uma vez por estação. Quando esgota, não volta igual.</p>
+        </div>
+        <div class="produtos">
+          <article class="produto">
+            <div class="produto__arte arte-vestido">
+              <span class="etiqueta etiqueta--novo">Novo</span>
+              <svg viewBox="0 0 100 120" aria-hidden="true">
+                <path d="M50 10 38 20 30 40l10 5 6-9-2 34-16 40h44L56 70l-2-34 6 9 10-5-8-20L50 10Z" />
+              </svg>
+            </div>
+            <div class="produto__corpo">
+              <div class="produto__topo"><h3>Vestido Midi Ondas</h3><span>R$ 329</span></div>
+              <p>Viscose leve com caimento fluido e alças reguláveis.</p>
+              <button class="produto__botao" data-produto="Vestido Midi Ondas">Adicionar à sacola</button>
+            </div>
+          </article>
+          <article class="produto">
+            <div class="produto__arte arte-camisa">
+              <svg viewBox="0 0 100 120" aria-hidden="true">
+                <path d="M35 18 22 28 11 52l12 6 9-15v57h36V43l9 15 12-6-11-24-13-10-8 6-7 7-7-7-8-6Z" />
+              </svg>
+            </div>
+            <div class="produto__corpo">
+              <div class="produto__topo"><h3>Camisa Linho Areia</h3><span>R$ 189</span></div>
+              <p>Linho 100% com toque fresco e botões de madeira.</p>
+              <button class="produto__botao" data-produto="Camisa Linho Areia">Adicionar à sacola</button>
+            </div>
+          </article>
+          <article class="produto">
+            <div class="produto__arte arte-calca">
+              <span class="etiqueta">Últimas peças</span>
+              <svg viewBox="0 0 100 120" aria-hidden="true">
+                <path d="M32 16h36l5 92H58L50 55 42 108H27L32 16Z" />
+              </svg>
+            </div>
+            <div class="produto__corpo">
+              <div class="produto__topo"><h3>Calça Cargo Preta</h3><span>R$ 249</span></div>
+              <p>Sarja resistente com bolsos laterais e cintura alta.</p>
+              <button class="produto__botao" data-produto="Calça Cargo Preta">Adicionar à sacola</button>
+            </div>
+          </article>
+          <article class="produto">
+            <div class="produto__arte arte-blazer">
+              <span class="etiqueta etiqueta--mais">Mais vendido</span>
+              <svg viewBox="0 0 100 120" aria-hidden="true">
+                <path d="M30 20 16 32 10 60l12 4 6-14v54h14l8-42 8 42h14V50l6 14 12-4-6-28-14-12-8 8-8 8-8-8-8-8Z" />
+              </svg>
+            </div>
+            <div class="produto__corpo">
+              <div class="produto__topo"><h3>Blazer Alfaiataria</h3><span>R$ 459</span></div>
+              <p>Ombro estruturado, forro em cetim e dois botões.</p>
+              <button class="produto__botao" data-produto="Blazer Alfaiataria">Adicionar à sacola</button>
+            </div>
+          </article>
+        </div>
+        <p class="aviso-sacola" id="avisoSacola" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="secao secao--historia" id="historia">
+      <div class="container historia">
+        <div class="historia__texto">
+          <p class="rotulo">Sobre a Vestê</p>
+          <h2>Moda que respeita quem faz e quem veste</h2>
+          <p>
+            A Vestê nasceu em 2021, num ateliê de bairro em São Paulo, com uma ideia simples:
+            roupa bonita não precisa ser descartável. Desenhamos cada peça aqui, costuramos em
+            lotes pequenos e escolhemos tecidos que duram várias estações.
+          </p>
+          <p>
+            Trabalhamos com costureiras parceiras que recebem por peça, com preço justo e
+            combinado antes de cada coleção. Por isso nossas quantidades são limitadas de verdade.
+          </p>
+          <div class="historia__numeros">
+            <div><strong>2021</strong><span>ano do primeiro ateliê</span></div>
+            <div><strong>+18 mil</strong><span>peças com novas donas</span></div>
+            <div><strong>0</strong><span>plástico nas embalagens</span></div>
+          </div>
+        </div>
+        <div class="historia__cartao" aria-hidden="true">
+          <p class="historia__frase">“Vista o que te faz sentir você — o resto é tendência.”</p>
+          <span>— Marina Costa, fundadora</span>
+          <div class="historia__carimbo">feito em<br />pequenos<br />lotes</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--depoimentos" id="depoimentos">
+      <div class="container">
+        <div class="secao__topo secao__topo--centro">
+          <p class="rotulo">Quem já veste</p>
+          <h2>O que as clientes contam</h2>
+        </div>
+        <div class="depoimentos">
+          <blockquote>
+            <p>“O vestido midi é a peça mais confortável que tenho. O tecido cai muito bem e não amassa fácil.”</p>
+            <footer><strong>Juliana T.</strong><span>Comprou Vestido Midi Ondas</span></footer>
+          </blockquote>
+          <blockquote>
+            <p>“Comprei o blazer para uma entrevista e recebi elogios o dia todo. Chegou em 3 dias, embalado com cuidado.”</p>
+            <footer><strong>Fernanda A.</strong><span>Comprou Blazer Alfaiataria</span></footer>
+          </blockquote>
+          <blockquote>
+            <p>“A camisa de linho virou uniforme do meu verão. Já queria uma segunda, mas esgotou!”</p>
+            <footer><strong>Beatriz M.</strong><span>Comprou Camisa Linho Areia</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contato">
+      <div class="container cta__interno">
+        <div>
+          <p class="rotulo rotulo--claro">Novidades primeiro</p>
+          <h2>Receba os lançamentos antes de todo mundo</h2>
+          <p>Uma mensagem por mês, com as novas peças, os bastidores do ateliê e acesso antecipado aos drops.</p>
+        </div>
+        <form class="cta__form" id="formNewsletter" novalidate>
+          <label class="sr-only" for="emailNewsletter">Seu e-mail</label>
+          <input id="emailNewsletter" name="email" type="email" placeholder="seu@email.com.br" required />
+          <button type="submit" class="botao botao--claro">Quero receber</button>
+          <p class="cta__msg" id="msgNewsletter" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__interno">
+      <div>
+        <strong>VESTÊ.</strong>
+        <p>Ateliê e loja online · Rua das Palmeiras, 310 — São Paulo · Seg a sex, 9h às 18h</p>
+      </div>
+      <div class="rodape__links">
+        <a href="#colecao">Coleção</a>
+        <a href="#historia">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a href="#inicio">Instagram</a>
+      </div>
+    </div>
+    <div class="container rodape__nota">© 2026 Vestê. Site demonstrativo, sem vendas reais.</div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

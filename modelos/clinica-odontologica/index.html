@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Sorriso Vivo | Odontologia humanizada</title>
+  <meta name="description" content="Clínica odontológica com atendimento humanizado, tecnologia e planos que cabem no seu bolso. Agende sua avaliação." />
+  <link rel="stylesheet" href="./estilo.css" />
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a href="#inicio" class="marca" aria-label="Clínica Sorriso Vivo">
+        <svg class="marca__icone" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2.5c-2.8 0-3.9 1.8-5.7 1.8C4.6 4.3 3 5.6 3 8.4c0 4.6 1.9 6.4 2.8 10.2.6 2.4 2.3 2.4 2.9 0 .5-1.9 1-3.8 3.3-3.8s2.8 1.9 3.3 3.8c.6 2.4 2.3 2.4 2.9 0C19.1 14.8 21 13 21 8.4c0-2.8-1.6-4.1-3.3-4.1-1.8 0-2.9-1.8-5.7-1.8Z" />
+        </svg>
+        <span>Clínica <strong>Sorriso Vivo</strong></span>
+      </a>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Navegação principal">
+        <a href="#servicos">Tratamentos</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#depoimentos">Pacientes</a>
+        <a href="#contato" class="botao botao--pequeno">Agendar avaliação</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero__grade">
+        <div class="hero__texto">
+          <p class="selo"><span class="selo__ponto"></span>Odontologia humanizada em Vila Nova</p>
+          <h1>Seu sorriso merece um cuidado <em>sob medida</em>.</h1>
+          <p class="hero__resumo">
+            Da limpeza preventiva aos implantes, cuidamos de cada detalhe com tecnologia de ponta,
+            atendimento sem pressa e um plano de tratamento que cabe no seu bolso.
+          </p>
+          <div class="hero__acoes">
+            <a href="#contato" class="botao">Agendar avaliação gratuita</a>
+            <a href="#servicos" class="botao botao--fantasma">Ver tratamentos</a>
+          </div>
+          <ul class="hero__provas">
+            <li><strong>4,9</strong><span>nota dos pacientes</span></li>
+            <li><strong>+3.200</strong><span>sorrisos atendidos</span></li>
+            <li><strong>12 anos</strong><span>de clínica aberta</span></li>
+          </ul>
+        </div>
+        <div class="hero__palco">
+          <div class="cena-3d" id="cena" data-cor="#0d9488" aria-hidden="true">
+            <canvas id="canvas"></canvas>
+            <div class="cena-3d__fallback"></div>
+          </div>
+          <div class="hero__cartao">
+            <span class="hero__cartao-icone">✓</span>
+            <div>
+              <strong>Primeira consulta com raio-X digital</strong>
+              <span>Avaliação completa em até 40 minutos, sem compromisso.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__onda" aria-hidden="true"></div>
+    </section>
+
+    <section class="secao" id="servicos">
+      <div class="container">
+        <div class="secao__topo">
+          <p class="rotulo">Tratamentos</p>
+          <h2>Tudo o que seu sorriso precisa em um só lugar</h2>
+          <p class="secao__linha">Cada plano começa com uma escuta atenta. Depois, montamos o tratamento no seu ritmo.</p>
+        </div>
+        <div class="servicos">
+          <article class="servico servico--destaque">
+            <span class="servico__num">01</span>
+            <h3>Limpeza e prevenção</h3>
+            <p>Profilaxia completa, aplicação de flúor e orientação para manter a saúde bucal em dia.</p>
+            <span class="servico__meta">A partir de R$ 180</span>
+          </article>
+          <article class="servico">
+            <span class="servico__num">02</span>
+            <h3>Clareamento dental</h3>
+            <p>Protocolos de consultório e caseiro com resultado natural, sem sensibilidade.</p>
+            <span class="servico__meta">A partir de R$ 890</span>
+          </article>
+          <article class="servico">
+            <span class="servico__num">03</span>
+            <h3>Ortodontia invisível</h3>
+            <p>Alinhadores transparentes planejados no digital. Você acompanha a evolução de perto.</p>
+            <span class="servico__meta">A partir de R$ 149/mês</span>
+          </article>
+          <article class="servico">
+            <span class="servico__num">04</span>
+            <h3>Implantes</h3>
+            <p>Cirurgia guiada por computador, com planejamento seguro e recuperação tranquila.</p>
+            <span class="servico__meta">Avaliação personalizada</span>
+          </article>
+          <article class="servico">
+            <span class="servico__num">05</span>
+            <h3>Lentes de contato dental</h3>
+            <p>Lâminas ultrafinas de porcelana para corrigir cor, forma e espaçamento.</p>
+            <span class="servico__meta">A partir de R$ 1.290</span>
+          </article>
+          <article class="servico">
+            <span class="servico__num">06</span>
+            <h3>Odontopediatria</h3>
+            <p>Primeiras consultas leves e divertidas, para a criança criar uma relação boa com o dentista.</p>
+            <span class="servico__meta">A partir de R$ 150</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--destaque" id="processo">
+      <div class="container">
+        <div class="secao__topo secao__topo--claro">
+          <p class="rotulo">Como funciona</p>
+          <h2>Do primeiro contato ao sorriso novo, em três passos</h2>
+        </div>
+        <ol class="passos">
+          <li>
+            <span>1</span>
+            <h3>Conversa e diagnóstico</h3>
+            <p>Entendemos sua rotina, seus medos e seus objetivos. Exames digitais na hora, sem desconforto.</p>
+          </li>
+          <li>
+            <span>2</span>
+            <h3>Plano transparente</h3>
+            <p>Você recebe o passo a passo, o prazo e o valor fechado por escrito. Nada de surpresa no meio do caminho.</p>
+          </li>
+          <li>
+            <span>3</span>
+            <h3>Tratamento e acompanhamento</h3>
+            <p>Realizamos o tratamento com agenda flexível e continuamos acompanhando você depois de terminar.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao" id="depoimentos">
+      <div class="container">
+        <div class="secao__topo">
+          <p class="rotulo">Pacientes</p>
+          <h2>Quem senta na cadeira, volta a sorrir</h2>
+        </div>
+        <div class="depoimentos">
+          <blockquote>
+            <p>“Sempre tive medo de dentista. Aqui me explicaram cada etapa com calma e eu consegui fazer o tratamento inteiro sem ansiedade.”</p>
+            <footer><strong>Camila R.</strong><span>Ortodontia invisível</span></footer>
+          </blockquote>
+          <blockquote>
+            <p>“Fechei o orçamento na primeira consulta e paguei exatamente o combinado. Atendimento pontual e equipe muito atenciosa.”</p>
+            <footer><strong>Rogério M.</strong><span>Implante unitário</span></footer>
+          </blockquote>
+          <blockquote>
+            <p>“Minha filha de 6 anos pede para voltar. Isso já diz tudo sobre o cuidado da equipe com as crianças.”</p>
+            <footer><strong>Patrícia L.</strong><span>Odontopediatria</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contato">
+      <div class="container cta__interno">
+        <div>
+          <p class="rotulo rotulo--claro">Agende agora</p>
+          <h2>Avaliação gratuita com raio-X digital incluso</h2>
+          <p>Atendemos de segunda a sábado, com horários pela manhã, à tarde e à noite. Respondemos em minutos.</p>
+        </div>
+        <div class="cta__acoes">
+          <a href="https://wa.me/5500000000000" class="botao botao--claro">Chamar no WhatsApp</a>
+          <span>ou ligue para (00) 0000-0000</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__interno">
+      <div>
+        <strong>Clínica Sorriso Vivo</strong>
+        <p>Rua das Acácias, 120 — Vila Nova · Seg a sáb, 8h às 20h</p>
+      </div>
+      <p class="rodape__nota">Responsável técnica: Dra. Marina Alves · CRO 00.000 · Site demonstrativo.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

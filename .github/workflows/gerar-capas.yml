@@ -35,7 +35,7 @@ jobs:
             command -v convert || echo "SEM convert"
             python3 -m http.server 8123 --bind 127.0.0.1 &
             sleep 1
-            node .github/scripts/capas.mjs || node .github/scripts/capas.mjs || { echo "FALHOU capas.mjs"; exit 1; }
+            node .github/scripts/capas.mjs
             python3 atualizar_dados.py
           } > .github/status.txt 2>&1
 
@@ -44,7 +44,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dados.js .github/status.txt modelos
+          git add -A
           if git diff --cached --quiet; then
             echo "Nada a comitar"
           else

@@ -77,7 +77,7 @@ Apresentar a coleção com desejo e sofisticação, explicar o diferencial de pr
 
 ## Critérios de aceite
 
-- A página abre por servidor local (`python3 -m http.server`) e o tecido 3D ondulante aparece animado no hero.
+- A página abre por servidor local (`python3 -m http.server`) sem erros no console e o tecido 3D ondulante aparece animado no hero.
 - Botão de sacola incrementa o contador e o formulário valida o e-mail sem recarregar a página.
 - Textos em português do Brasil, com tom editorial e sem alegações ambientais não comprovadas.
 - Nenhum recurso externo é obrigatório para a página funcionar.

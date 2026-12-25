@@ -1,3 +1,4 @@
+# Gera dados.js e as capas JPG dos modelos; roda quando este arquivo muda.
 name: Gerar dados e capas
 
 on:

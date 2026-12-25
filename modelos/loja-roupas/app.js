@@ -73,8 +73,7 @@ function iniciar() {
   renderer.toneMappingExposure = 1.1;
 
   const cena = new THREE.Scene();
-  const camara = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
-  const camera = camara;
+  const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
   camera.position.set(0, 0.75, 8.4);
   camera.lookAt(0, -0.1, 0);
 
@@ -92,7 +91,7 @@ function iniciar() {
   luzQuente.position.set(3.4, -1.6, 2.8);
   cena.add(luzQuente);
   const luzFundo = new THREE.DirectionalLight(0x8fb4ff, 0.9);
-  luzFundo.position.set(3, 2, -4);
+  luzFundo.position.set(-3, 2, -4);
   cena.add(luzFundo);
 
   // --- Tecido ondulante ---

@@ -73,6 +73,6 @@ Mostrar competência técnica e repertório visual em poucos segundos e **gerar 
 
 ## Critérios de aceite
 
-- A página abre por servidor local (`python3 -m http.server`) e os cards 3D orbitando aparecem animados no hero.
+- A página abre por servidor local (`python3 -m http.server`) sem erros no console e os cards 3D orbitando aparecem animados no hero.
 - Textos em português do Brasil, em primeira pessoa e sem clichês de currículo.
 - Nenhum recurso externo é obrigatório para a página funcionar.

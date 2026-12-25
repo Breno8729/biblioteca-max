@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucas Andrade | Designer & Desenvolvedor Front-end</title>
+  <meta name="description" content="Portfólio de Lucas Andrade, designer e desenvolvedor front-end. Sites, produtos digitais e interfaces com personalidade." />
+  <link rel="stylesheet" href="./estilo.css" />
+</head>
+<body>
+  <div class="luz-topo" aria-hidden="true"></div>
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a href="#inicio" class="marca" aria-label="Lucas Andrade">
+        <span class="marca__sigla">LA</span>
+        <span class="marca__nome">lucas<span>.dev</span></span>
+      </a>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Navegação principal">
+        <a href="#projetos"><span class="menu__num">01.</span> Projetos</a>
+        <a href="#servicos"><span class="menu__num">02.</span> Serviços</a>
+        <a href="#sobre"><span class="menu__num">03.</span> Sobre</a>
+        <a href="#contato" class="botao botao--pequeno">Vamos conversar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero__grade">
+        <div class="hero__texto">
+          <p class="selo"><span class="selo__ponto"></span>Disponível para projetos · Remoto, Brasil</p>
+          <h1>Desenho e construo <span class="grad">interfaces</span> que as pessoas lembram.</h1>
+          <p class="hero__resumo">
+            Sou Lucas, designer e desenvolvedor front-end. Uno estética, movimento e código limpo
+            para criar sites e produtos digitais rápidos, acessíveis e com personalidade própria.
+          </p>
+          <div class="hero__acoes">
+            <a href="#projetos" class="botao">Ver projetos selecionados</a>
+            <a href="#contato" class="botao botao--fantasma">Me enviar um e-mail</a>
+          </div>
+          <ul class="stack" aria-label="Tecnologias">
+            <li>React</li><li>Next.js</li><li>TypeScript</li><li>Three.js</li><li>Tailwind</li><li>Figma</li>
+          </ul>
+        </div>
+        <div class="hero__palco">
+          <div class="cena-3d" id="cena" data-cor="#a78bfa" aria-hidden="true">
+            <canvas id="canvas"></canvas>
+            <div class="cena-3d__fallback"></div>
+          </div>
+          <div class="hero__legenda">
+            <span class="hero__legenda-ponto"></span>
+            <span>design + código + movimento</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="projetos">
+      <div class="container">
+        <div class="secao__topo">
+          <p class="rotulo"><span>01.</span> Projetos</p>
+          <h2>Alguns trabalhos que me orgulho de mostrar</h2>
+        </div>
+        <div class="projetos">
+          <article class="projeto projeto--grande">
+            <div class="projeto__arte arte-a" aria-hidden="true">
+              <span class="arte__janela j1"></span>
+              <span class="arte__janela j2"></span>
+              <span class="arte__janela j3"></span>
+            </div>
+            <div class="projeto__corpo">
+              <div class="projeto__meta"><span>2026</span><span>Site institucional + 3D</span></div>
+              <h3>Órbita Studio</h3>
+              <p>Site de estúdio de arquitetura com visualização 3D interativa e taxa de conversão 38% maior.</p>
+              <ul class="tags"><li>Next.js</li><li>Three.js</li><li>Design System</li></ul>
+            </div>
+          </article>
+          <article class="projeto">
+            <div class="projeto__arte arte-b" aria-hidden="true">
+              <span class="arte__onda"></span>
+              <span class="arte__onda o2"></span>
+            </div>
+            <div class="projeto__corpo">
+              <div class="projeto__meta"><span>2025</span><span>Produto SaaS</span></div>
+              <h3>Fluxo Financeiro</h3>
+              <p>Painel web para gestão de pequenos negócios, do wireframe ao front-end em produção.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Gráficos</li></ul>
+            </div>
+          </article>
+          <article class="projeto">
+            <div class="projeto__arte arte-c" aria-hidden="true">
+              <span class="arte__grade"></span>
+              <span class="arte__bloco b1"></span>
+              <span class="arte__bloco b2"></span>
+            </div>
+            <div class="projeto__corpo">
+              <div class="projeto__meta"><span>2025</span><span>E-commerce</span></div>
+              <h3>Verde Vivo Plantas</h3>
+              <p>Loja online com catálogo rápido, checkout em uma etapa e identidade visual autoral.</p>
+              <ul class="tags"><li>Next.js</li><li>Tailwind</li><li>UX Writing</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--servicos" id="servicos">
+      <div class="container">
+        <div class="secao__topo">
+          <p class="rotulo"><span>02.</span> Serviços</p>
+          <h2>Como eu posso ajudar o seu projeto</h2>
+        </div>
+        <div class="servicos">
+          <article class="servico">
+            <span class="servico__num">01</span>
+            <h3>Sites e landing pages</h3>
+            <p>Páginas rápidas, responsivas e pensadas para converter, com animações que fazem sentido.</p>
+            <ul><li>Design sob medida</li><li>Next.js ou HTML/CSS/JS</li><li>SEO técnico e performance</li></ul>
+          </article>
+          <article class="servico servico--destaque">
+            <span class="servico__num">02</span>
+            <h3>Produtos digitais</h3>
+            <p>Do fluxo do usuário ao componente: interfaces de sistemas, dashboards e aplicativos web.</p>
+            <ul><li>Protótipo no Figma</li><li>Design system em código</li><li>Testes de usabilidade</li></ul>
+          </article>
+          <article class="servico">
+            <span class="servico__num">03</span>
+            <h3>Movimento e 3D</h3>
+            <p>Cenas em three.js e microinterações que dão identidade ao seu site sem pesar no carregamento.</p>
+            <ul><li>WebGL com three.js</li><li>Animações com CSS e JS</li><li>Otimização para mobile</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="sobre">
+      <div class="container sobre">
+        <div class="sobre__texto">
+          <p class="rotulo"><span>03.</span> Sobre</p>
+          <h2>Design com intenção, código com cuidado</h2>
+          <p>
+            Há 6 anos trabalho entre a prancheta e o editor de código. Comecei como designer gráfico,
+            aprendi a programar para tirar as ideias do papel e hoje ajudo marcas e times de produto
+            a lançar experiências digitais que funcionam de verdade.
+          </p>
+          <p>
+            Meu jeito de trabalhar é simples: entender o problema, desenhar soluções claras, construir
+            com tecnologia atual e medir o resultado. Sem enrolação e com comunicação direta.
+          </p>
+        </div>
+        <div class="sobre__ficha">
+          <div class="ficha__linha"><span>Base</span><strong>Curitiba, Brasil · remoto</strong></div>
+          <div class="ficha__linha"><span>Experiência</span><strong>6 anos em design e front-end</strong></div>
+          <div class="ficha__linha"><span>Ferramentas</span><strong>Figma, VS Code, Blender, Git</strong></div>
+          <div class="ficha__linha"><span>Entrega</span><strong>Prazo combinado por escrito</strong></div>
+          <a href="#contato" class="botao">Baixar currículo em PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contato" id="contato">
+      <div class="container contato__interno">
+        <p class="rotulo rotulo--centro"><span>04.</span> Contato</p>
+        <h2>Tem uma ideia?<br />Vamos tirar do papel.</h2>
+        <p>Conte um pouco sobre o projeto, o prazo e o que você espera. Respondo em até 1 dia útil.</p>
+        <a href="mailto:ola@lucasandrade.dev" class="botao botao--grande">ola@lucasandrade.dev</a>
+        <div class="contato__redes">
+          <a href="#inicio">GitHub</a>
+          <a href="#inicio">LinkedIn</a>
+          <a href="#inicio">Behance</a>
+          <a href="#inicio">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__interno">
+      <span>© 2026 Lucas Andrade. Feito com código, café e three.js.</span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

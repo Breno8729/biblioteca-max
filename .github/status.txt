@@ -1,40 +1,33 @@
 node v20.20.2
-SEM convert
+Pillow 12.1.1
 abrindo clinica-odontologica...
-127.0.0.1 - - [25/Dec/2026 13:40:16] "GET /modelos/clinica-odontologica/ HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:40:16] "GET /modelos/clinica-odontologica/estilo.css HTTP/1.1" 200 -
-127.0.0.1 - - [25/Dec/2026 13:40:16] "GET /modelos/clinica-odontologica/app.js HTTP/1.1" 200 -
-node:internal/child_process:1123
-    result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);
-                   ^
-
-<ref *1> Error: spawnSync convert ENOENT
-    at Object.spawnSync (node:internal/child_process:1123:20)
-    at spawnSync (node:child_process:877:24)
-    at execFileSync (node:child_process:920:15)
-    at file:///home/runner/work/biblioteca-max/biblioteca-max/.github/scripts/capas.mjs:40:5 {
-  errno: -2,
-  code: 'ENOENT',
-  syscall: 'spawnSync convert',
-  path: 'convert',
-  spawnargs: [
-    '/tmp/capa-clinica-odontologica.png',
-    '-resize',
-    '640x',
-    '-quality',
-    '70',
-    '-sampling-factor',
-    '4:2:0',
-    '-strip',
-    'modelos/clinica-odontologica/capa.jpg'
-  ],
-  error: [Circular *1],
-  status: null,
-  signal: null,
-  output: null,
-  pid: 0,
-  stdout: null,
-  stderr: null
-}
-
-Node.js v20.20.2
+127.0.0.1 - - [25/Dec/2026 13:42:15] "GET /modelos/clinica-odontologica/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:42:15] "GET /modelos/clinica-odontologica/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:42:15] "GET /modelos/clinica-odontologica/estilo.css HTTP/1.1" 200 -
+convertido modelos/clinica-odontologica/capa.jpg 640 410
+capa clinica-odontologica: 27508 bytes
+abrindo cafeteria...
+127.0.0.1 - - [25/Dec/2026 13:42:23] "GET /modelos/cafeteria/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:42:23] "GET /modelos/cafeteria/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:42:23] "GET /modelos/cafeteria/estilo.css HTTP/1.1" 200 -
+convertido modelos/cafeteria/capa.jpg 640 410
+capa cafeteria: 23297 bytes
+abrindo portfolio-dev...
+127.0.0.1 - - [25/Dec/2026 13:42:29] "GET /modelos/portfolio-dev/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:42:29] "GET /modelos/portfolio-dev/estilo.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:42:29] "GET /modelos/portfolio-dev/app.js HTTP/1.1" 200 -
+convertido modelos/portfolio-dev/capa.jpg 640 410
+capa portfolio-dev: 28060 bytes
+abrindo curso-online...
+127.0.0.1 - - [25/Dec/2026 13:42:34] "GET /modelos/curso-online/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:42:34] "GET /modelos/curso-online/estilo.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:42:34] "GET /modelos/curso-online/app.js HTTP/1.1" 200 -
+convertido modelos/curso-online/capa.jpg 640 410
+capa curso-online: 36129 bytes
+abrindo loja-roupas...
+127.0.0.1 - - [25/Dec/2026 13:42:40] "GET /modelos/loja-roupas/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:42:40] "GET /modelos/loja-roupas/estilo.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 13:42:40] "GET /modelos/loja-roupas/app.js HTTP/1.1" 200 -
+convertido modelos/loja-roupas/capa.jpg 640 410
+capa loja-roupas: 27074 bytes
+/home/runner/work/biblioteca-max/biblioteca-max/dados.js gerado com 5 modelos e seus prompts (41309 bytes).

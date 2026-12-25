@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fluxo IA | Curso online de automação com IA para pequenos negócios</title>
+  <meta name="description" content="Curso online e prático de automação com inteligência artificial para donos de pequenos negócios. 4 semanas, 32 aulas e projetos reais." />
+  <link rel="stylesheet" href="./estilo.css" />
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a href="#inicio" class="marca" aria-label="Fluxo IA">
+        <svg class="marca__icone" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="9" />
+          <path d="M9 20c2.6-7 4.6-9.6 7-9.6 2.2 0 3.2 2 4 4.2.8 2.2 1.6 3.4 3 3.4" fill="none" stroke="#06101f" stroke-width="2.6" stroke-linecap="round" />
+        </svg>
+        <span>Fluxo<em>IA</em></span>
+      </a>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Navegação principal">
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#instrutor">Instrutor</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#planos" class="botao botao--pequeno">Garantir vaga</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero__grade">
+        <div class="hero__texto">
+          <p class="selo"><span class="selo__ponto"></span>Turma de janeiro · 60 vagas</p>
+          <h1>Automatize o que rouba seu tempo. Foque no que <span class="grad">faz seu negócio crescer</span>.</h1>
+          <p class="hero__resumo">
+            Curso online e mão na massa: em 4 semanas você monta respostas automáticas no WhatsApp,
+            organiza seus orçamentos e cria seu primeiro assistente de IA — sem saber programar.
+          </p>
+          <div class="hero__acoes">
+            <a href="#planos" class="botao">Quero garantir minha vaga</a>
+            <a href="#conteudo" class="botao botao--fantasma">Ver a programação</a>
+          </div>
+          <ul class="hero__provas">
+            <li><strong>+2.400</strong><span>alunos formados</span></li>
+            <li><strong>4,8/5</strong><span>nota média das turmas</span></li>
+            <li><strong>32 aulas</strong><span>práticas e curtas</span></li>
+          </ul>
+        </div>
+        <div class="hero__palco">
+          <div class="cena-3d" id="cena" data-cor="#38bdf8" aria-hidden="true">
+            <canvas id="canvas"></canvas>
+            <div class="cena-3d__fallback"></div>
+          </div>
+          <div class="hero__aula">
+            <span class="hero__aula-play">▶</span>
+            <div>
+              <strong>Aula gratuita: seu primeiro fluxo</strong>
+              <span>18 min · assista e já aplique hoje</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="conteudo">
+      <div class="container">
+        <div class="secao__topo">
+          <p class="rotulo">Programação</p>
+          <h2>Quatro módulos, um projeto funcionando no final</h2>
+          <p>Cada aula tem vídeo curto, passo a passo escrito e um desafio para aplicar no seu próprio negócio.</p>
+        </div>
+        <div class="modulos">
+          <article class="modulo">
+            <div class="modulo__topo"><span class="modulo__num">01</span><span class="modulo__aulas">6 aulas · 1h20</span></div>
+            <h3>Entendendo o fluxo do seu negócio</h3>
+            <p>Mapeie as tarefas repetitivas e descubra o que vale a pena automatizar primeiro.</p>
+            <ul><li>Mapa de tarefas repetitivas</li><li>Erros caros em automação</li><li>Escolhendo a ferramenta certa</li></ul>
+          </article>
+          <article class="modulo">
+            <div class="modulo__topo"><span class="modulo__num">02</span><span class="modulo__aulas">8 aulas · 2h05</span></div>
+            <h3>Atendimento automático no WhatsApp</h3>
+            <p>Configure respostas inteligentes, triagem de pedidos e agendamento sem contratar ninguém.</p>
+            <ul><li>Fluxo de boas-vindas</li><li>Perguntas frequentes com IA</li><li>Passando para o atendimento humano</li></ul>
+          </article>
+          <article class="modulo">
+            <div class="modulo__topo"><span class="modulo__num">03</span><span class="modulo__aulas">9 aulas · 2h30</span></div>
+            <h3>Orçamentos, planilhas e documentos</h3>
+            <p>Gere propostas e resumos automaticamente, com conexão entre planilhas e ferramentas de IA.</p>
+            <ul><li>Modelos de orçamento</li><li>Resumos de reunião</li><li>Organização de pedidos e estoque</li></ul>
+          </article>
+          <article class="modulo modulo--destaque">
+            <div class="modulo__topo"><span class="modulo__num">04</span><span class="modulo__aulas">9 aulas · 2h35</span></div>
+            <h3>Seu primeiro assistente de IA</h3>
+            <p>Junte tudo em um assistente que responde com o tom da sua marca e entrega o projeto final.</p>
+            <ul><li>Base de conhecimento da empresa</li><li>Fluxos com gatilhos e testes</li><li>Publicação e acompanhamento</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--paraquem">
+      <div class="container paraquem">
+        <div class="paraquem__texto">
+          <p class="rotulo">Para quem é</p>
+          <h2>Feito para quem toca o negócio e não tem tempo sobrando</h2>
+          <p>Você não precisa saber programar nem entender de tecnologia. Precisa de um computador, internet e duas horas por semana.</p>
+        </div>
+        <ul class="publico">
+          <li><span>01</span><div><strong>Donos de pequenos negócios</strong><p>Lojas, clínicas, salões, restaurantes e prestadores de serviço que atendem pelo WhatsApp.</p></div></li>
+          <li><span>02</span><div><strong>Freelancers e autônomos</strong><p>Quem quer reduzir o tempo com orçamentos, propostas e follow-up de clientes.</p></div></li>
+          <li><span>03</span><div><strong>Equipes pequenas</strong><p>Times de 2 a 10 pessoas que precisam organizar processos sem contratar um time de tecnologia.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao" id="instrutor">
+      <div class="container instrutor">
+        <div class="instrutor__avatar" aria-hidden="true">
+          <span>RA</span>
+          <div class="instrutor__aro"></div>
+        </div>
+        <div class="instrutor__texto">
+          <p class="rotulo">Quem ensina</p>
+          <h2>Rafael Antunes</h2>
+          <p>
+            Especialista em automação de processos, já ajudou mais de 300 pequenos negócios a organizar
+            o atendimento e reduzir tarefas manuais. Ensina de um jeito direto, sem jargão e com projetos
+            que saem funcionando.
+          </p>
+          <ul class="credenciais">
+            <li>10 anos em tecnologia e operações</li>
+            <li>+300 negócios atendidos em consultoria</li>
+            <li>Professor de automação em comunidades de empreendedores</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--planos" id="planos">
+      <div class="container">
+        <div class="secao__topo secao__topo--centro">
+          <p class="rotulo">Planos</p>
+          <h2>Escolha como você quer aprender</h2>
+          <p>Matrícula imediata, acesso por 12 meses e garantia incondicional de 7 dias.</p>
+        </div>
+        <div class="planos">
+          <article class="plano">
+            <h3>Essencial</h3>
+            <p class="plano__desc">Para começar no seu ritmo, com todo o conteúdo do curso.</p>
+            <p class="plano__preco"><span>12x</span> R$ 29<em>ou R$ 297 à vista</em></p>
+            <ul>
+              <li>32 aulas em vídeo</li>
+              <li>Materiais e modelos prontos para baixar</li>
+              <li>Projeto final guiado passo a passo</li>
+              <li>Acesso por 12 meses</li>
+            </ul>
+            <a href="https://wa.me/5500000000000" class="botao botao--fantasma">Começar pelo Essencial</a>
+          </article>
+          <article class="plano plano--destaque">
+            <span class="plano__selo">Mais escolhido</span>
+            <h3>Pro com mentoria</h3>
+            <p class="plano__desc">Para quem quer acompanhamento e ajuda para aplicar no negócio.</p>
+            <p class="plano__preco"><span>12x</span> R$ 59<em>ou R$ 597 à vista</em></p>
+            <ul>
+              <li>Tudo do plano Essencial</li>
+              <li>4 encontros ao vivo de mentoria em grupo</li>
+              <li>Revisão do seu projeto pelo instrutor</li>
+              <li>Biblioteca de automações prontas</li>
+              <li>Acesso por 24 meses</li>
+            </ul>
+            <a href="https://wa.me/5500000000000" class="botao">Quero o Pro com mentoria</a>
+          </article>
+        </div>
+        <p class="garantia"><strong>Garantia de 7 dias:</strong> assista às primeiras aulas e, se não fizer sentido para você, devolvemos 100% do valor.</p>
+      </div>
+    </section>
+
+    <section class="secao" id="faq">
+      <div class="container faq">
+        <div class="secao__topo">
+          <p class="rotulo">Dúvidas frequentes</p>
+          <h2>Perguntas que chegam antes da matrícula</h2>
+        </div>
+        <details open>
+          <summary>Preciso saber programar?</summary>
+          <p>Não. Usamos ferramentas visuais e modelos prontos. Toda aula mostra o passo a passo na tela, e você pode repetir quantas vezes quiser.</p>
+        </details>
+        <details>
+          <summary>Quanto tempo preciso dedicar por semana?</summary>
+          <p>Cerca de 2 horas. As aulas têm entre 8 e 20 minutos e ficam gravadas para você assistir quando puder.</p>
+        </details>
+        <details>
+          <summary>As ferramentas usadas são pagas?</summary>
+          <p>Os módulos funcionam com as versões gratuitas das principais ferramentas. Também indicamos planos pagos opcionais, úteis apenas quando o negócio cresce.</p>
+        </details>
+        <details>
+          <summary>O curso serve para qualquer tipo de negócio?</summary>
+          <p>Sim. Os exemplos cobrem lojas, serviços, clínicas e restaurantes, e você aplica os fluxos no seu próprio contexto desde a primeira semana.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta__interno">
+        <h2>Próxima turma começa em janeiro.<br />Suas horas livres agradecem.</h2>
+        <p>As vagas com mentoria são limitadas para garantir atenção a cada aluno.</p>
+        <a href="#planos" class="botao botao--grande">Garantir minha vaga</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__interno">
+      <span><strong>Fluxo IA</strong> · curso online de automação para pequenos negócios</span>
+      <span>contato@fluxoia.com.br · CNPJ 00.000.000/0001-00 · Site demonstrativo</span>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
